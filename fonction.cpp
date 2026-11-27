@@ -165,6 +165,7 @@ return c;
 void partie_deux_joueurs()
 {
 vector<vector<int>> g = grille_vide();
+affiche(g);
 int p = 0;
 while (p!=1)
     {
