@@ -21,8 +21,6 @@ Implémentation complète du jeu \*\*Puissance 4\*\* en C++ pour terminal Window
 
 &#x20; \* Bannière titre en ASCII art
 
-&#x20; \* Grille colorée via séquences d'échappement ANSI (pions rouges et jaunes)
-
 &#x20; \* Gestion de l'encodage UTF-8 et rafraîchissement de la console Windows (`windows.h`)
 
 \* \*\*Sécurité des saisies :\*\* contrôle des colonnes hors limites ou déjà pleines avant chaque coup.
